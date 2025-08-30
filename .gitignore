@@ -1,0 +1,20 @@
+﻿# Node / React Native / Expo
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+android/app/build/
+ios/build/
+*.log
+
+# Local config / secrets / DBs
+.env
+.env.*
+*.db
+*.sqlite
+app.db
+
+# OS/editor junk
+.DS_Store
+.vscode/
